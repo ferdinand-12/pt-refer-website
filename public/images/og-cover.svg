@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0A0A0A"/>
+  <circle cx="960" cy="160" r="220" fill="#F5C542" opacity="0.08"/>
+  <text x="90" y="300" font-family="Space Grotesk, sans-serif" font-size="30" font-weight="600" fill="#F5C542" letter-spacing="4">YOUR TECHNOLOGY PARTNER</text>
+  <text x="90" y="370" font-family="Space Grotesk, sans-serif" font-size="64" font-weight="600" fill="#F5F3EE">Pt.ReFer</text>
+  <text x="90" y="420" font-family="Inter, sans-serif" font-size="24" fill="#9A9A9A">Software · Mobile · UI/UX · Infrastructure</text>
+</svg>
