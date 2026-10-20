@@ -17,6 +17,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title,
   description,
+
+  verification: {
+    google: "8ZI_pOeqDMYfD7kGYy2TH4fA3rqaRHE3XtEqDC9moAs",
+  },
+
   keywords: [
     "Pt.ReFer",
     "software development",
