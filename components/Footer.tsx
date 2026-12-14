@@ -1,7 +1,8 @@
 "use client";
 
-import { Mail, MessageCircle } from "lucide-react";
+import { Mail, MessageCircle, ShoppingBag } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { STORE_URL } from "@/data/links";
 
 const rawStack = [
   { id: "Perangkat Lunak", en: "Software" },
@@ -17,6 +18,11 @@ const socials = [
 
 export default function Footer() {
   const { language, t } = useLanguage();
+
+  const connectLinks = [
+    ...socials,
+    { label: t.footer.store, href: STORE_URL, icon: ShoppingBag },
+  ];
 
   return (
     <footer className="border-t border-warm-white/10">
@@ -43,7 +49,7 @@ export default function Footer() {
           <div className="md:col-span-3">
             <p className="eyebrow text-muted-gray mb-4">{t.footer.connect}</p>
             <ul className="flex flex-col gap-2.5">
-              {socials.map((s) => (
+              {connectLinks.map((s) => (
                 <li key={s.label}>
                   <a
                     href={s.href}

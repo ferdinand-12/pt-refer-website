@@ -11,6 +11,7 @@ export interface Translations {
     solutions: string;
     work: string;
     about: string;
+    store: string;
     letsTalk: string;
     openMenu: string;
     closeMenu: string;
@@ -26,6 +27,7 @@ export interface Translations {
     eyebrow: string;
     title: string;
     description: string;
+    viewStore: string;
   };
   solutions: {
     eyebrow: string;
@@ -82,6 +84,7 @@ export interface Translations {
     tagline: string;
     whatWeDo: string;
     connect: string;
+    store: string;
     motto: string;
   };
   projectDetail: {

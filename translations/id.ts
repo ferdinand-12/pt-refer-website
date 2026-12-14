@@ -6,6 +6,7 @@ export const id: Translations = {
     solutions: "Solusi",
     work: "Karya",
     about: "Tentang",
+    store: "Store",
     letsTalk: "Hubungi Kami",
     openMenu: "Buka menu",
     closeMenu: "Tutup menu",
@@ -23,6 +24,7 @@ export const id: Translations = {
     title: "Teknologi yang bekerja untuk bisnis Anda.",
     description:
       "Empat kapabilitas, satu mitra — disatukan agar seluruh sistem Anda bekerja selaras, bukan sekadar kumpulan alat yang terpisah.",
+    viewStore: "Lihat Paket & Harga di Store",
   },
   solutions: {
     eyebrow: "Solusi",
@@ -83,6 +85,7 @@ export const id: Translations = {
     tagline: "Mitra Teknologi Anda",
     whatWeDo: "Layanan Kami",
     connect: "Terhubung",
+    store: "Pt.ReFer Store",
     motto: "Refer to God.",
   },
   projectDetail: {

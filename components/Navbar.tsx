@@ -5,6 +5,7 @@ import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { STORE_URL } from "@/data/links";
 import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Navbar() {
@@ -13,10 +14,11 @@ export default function Navbar() {
   const { t } = useLanguage();
 
   const links = [
-    { label: t.nav.services, href: "/#services" },
-    { label: t.nav.solutions, href: "/#solutions" },
-    { label: t.nav.work, href: "/#work" },
-    { label: t.nav.about, href: "/#about" },
+    { label: t.nav.services, href: "/#services", external: false },
+    { label: t.nav.solutions, href: "/#solutions", external: false },
+    { label: t.nav.work, href: "/#work", external: false },
+    { label: t.nav.about, href: "/#about", external: false },
+    { label: t.nav.store, href: STORE_URL, external: true },
   ];
 
   useEffect(() => {
@@ -50,15 +52,28 @@ export default function Navbar() {
         </Link>
 
         <nav className="hidden md:flex items-center gap-10">
-          {links.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="text-sm text-warm-white/75 hover:text-refer-yellow transition-colors"
-            >
-              {link.label}
-            </Link>
-          ))}
+          {links.map((link) =>
+            link.external ? (
+              <a
+                key={link.href}
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-sm text-warm-white/75 hover:text-refer-yellow transition-colors"
+              >
+                {link.label}
+                <ArrowUpRight size={13} />
+              </a>
+            ) : (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="text-sm text-warm-white/75 hover:text-refer-yellow transition-colors"
+              >
+                {link.label}
+              </Link>
+            )
+          )}
         </nav>
 
         {/* Desktop Language Switcher + CTA */}
@@ -97,16 +112,30 @@ export default function Navbar() {
             className="md:hidden overflow-hidden bg-deep-black border-b border-warm-white/10"
           >
             <div className="container-max flex flex-col py-6 gap-1">
-              {links.map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  onClick={() => setOpen(false)}
-                  className="py-3 text-base text-warm-white/85 border-b border-warm-white/5 last:border-none"
-                >
-                  {link.label}
-                </Link>
-              ))}
+              {links.map((link) =>
+                link.external ? (
+                  <a
+                    key={link.href}
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={() => setOpen(false)}
+                    className="inline-flex items-center justify-between py-3 text-base text-warm-white/85 border-b border-warm-white/5 last:border-none"
+                  >
+                    {link.label}
+                    <ArrowUpRight size={16} className="text-refer-yellow" />
+                  </a>
+                ) : (
+                  <Link
+                    key={link.href}
+                    href={link.href}
+                    onClick={() => setOpen(false)}
+                    className="py-3 text-base text-warm-white/85 border-b border-warm-white/5 last:border-none"
+                  >
+                    {link.label}
+                  </Link>
+                )
+              )}
               <Link
                 href="/#contact"
                 onClick={() => setOpen(false)}

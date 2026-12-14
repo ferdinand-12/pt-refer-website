@@ -6,6 +6,7 @@ export const en: Translations = {
     solutions: "Solutions",
     work: "Work",
     about: "About",
+    store: "Store",
     letsTalk: "Let’s Talk",
     openMenu: "Open menu",
     closeMenu: "Close menu",
@@ -23,6 +24,7 @@ export const en: Translations = {
     title: "Technology that works for your business.",
     description:
       "Four capabilities, one partner — brought together so your systems work as a whole, not a pile of disconnected tools.",
+    viewStore: "Browse Packages in Store",
   },
   solutions: {
     eyebrow: "Solutions",
@@ -83,6 +85,7 @@ export const en: Translations = {
     tagline: "Your Technology Partner",
     whatWeDo: "What We Do",
     connect: "Let’s Connect",
+    store: "Pt.ReFer Store",
     motto: "Refer to God.",
   },
   projectDetail: {

@@ -1,6 +1,8 @@
 "use client";
 
+import { ArrowUpRight } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { STORE_URL } from "@/data/links";
 import { getLocalizedServices } from "@/data/services";
 import Reveal from "./Reveal";
 
@@ -22,6 +24,18 @@ export default function Services() {
             <p className="text-muted-gray text-base md:text-lg max-w-md">
               {t.services.description}
             </p>
+            <a
+              href={STORE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group mt-5 inline-flex items-center gap-1.5 text-sm font-medium text-refer-yellow hover:text-refer-yellow-dim transition-colors"
+            >
+              {t.services.viewStore}
+              <ArrowUpRight
+                size={15}
+                className="transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+              />
+            </a>
           </Reveal>
         </div>
 
