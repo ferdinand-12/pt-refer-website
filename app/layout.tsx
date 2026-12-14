@@ -54,7 +54,11 @@ export const metadata: Metadata = {
     images: ["/images/og-cover.svg"],
   },
   icons: {
-    icon: "/favicon.svg",
+    icon: [
+      { url: "/logo/Logo Pt.ReFer.png", type: "image/png" },
+    ],
+    shortcut: "/logo/Logo Pt.ReFer.png",
+    apple: "/logo/Logo Pt.ReFer.png",
   },
 };
 
